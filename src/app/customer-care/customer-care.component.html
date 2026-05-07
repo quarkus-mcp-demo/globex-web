@@ -7,8 +7,10 @@
   <div class="container card-body">
     <div class="care-header">
       <div>
-        <i class="fa fa-headphones care-icon"></i>
-        <span class="care-title">Customer Care</span>
+        <span class="care-title">
+          <img src="assets/images/Glo.png" alt="Hi, I'm Glo" class="care-icon">
+          May I help you?
+        </span>
       </div>
       <div class="container" style="padding-bottom: 15px;">
         <span style="float: right;">Logged in as {{ this.userId ? this.userId : 'Guest' }}</span>
@@ -45,7 +47,7 @@
           type="text"
           [(ngModel)]="newMessage"
           name="message"
-          placeholder="Type your message..."
+          placeholder="Say Hi to speak with me..."
           class="form-control message-input"
           [disabled]="isLoading">
         <button
